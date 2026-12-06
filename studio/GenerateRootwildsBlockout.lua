@@ -208,7 +208,8 @@ local P = {
 -- Main and optional walking routes.
 makePath("MainTrail_BaseToArch", P.Base, P.Arch, 42)
 makePath("MainTrail_ArchToGrove", P.Arch, P.Grove, 38)
-makePath("MainTrail_GroveToHollow", P.Grove, P.Hollow, 34)
+makePath("MainTrail_GroveToFord", P.Grove, P.Ford, 30)
+makePath("MainTrail_FordToHollow", P.Ford, P.Hollow, 30)
 makePath("MainTrail_HollowToWaterfall", P.Hollow, P.Waterfall, 34)
 makePath("OptionalTrail_GroveToCamp", P.Grove, P.Camp, 24)
 makePath("OptionalTrail_CampToBloom", P.Camp, P.Bloom, 24)
