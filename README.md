@@ -29,6 +29,7 @@ Players form small expedition crews, travel through interconnected underground e
 
 ## Project documents
 
+- [Development Roadmap](docs/ROADMAP.md) — milestone order, task checklists, dependencies, exit criteria and expansion gates.
 - [ROOTWILDS Level Design](docs/ROOTWILDS_LEVEL_DESIGN.md) — map coordinates, routes, points of interest, ecology, traversal, and acceptance criteria.
 - [Expedition 001: The Forgotten Waterway](docs/EXPEDITION_001_THE_FORGOTTEN_WATERWAY.md) — objective sequence, branches, state flow, rewards, and multiplayer behavior.
 - [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md) — Roblox implementation approach, code boundaries, data ownership, and build workflow.
