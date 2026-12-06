@@ -149,8 +149,8 @@ local function makeMushroom(x: number, z: number, scale: number, capColor: Color
 	local glow = makePart(
 		props,
 		"MushroomGillGlow",
-		Vector3.new(capDiameter * 0.64, 1.4 * scale, capDiameter * 0.64),
-		CFrame.new(x, height - 0.5 * scale, z),
+		Vector3.new(1.4 * scale, capDiameter * 0.64, capDiameter * 0.64),
+		CFrame.new(x, height - 0.5 * scale, z) * CFrame.Angles(0, 0, math.rad(90)),
 		COLORS.MushroomGlow,
 		Enum.Material.Neon,
 		0.2
@@ -219,14 +219,14 @@ makePath("OptionalTrail_HollowToSurvey", P.Hollow, P.Survey, 18)
 
 -- Root River: transparent water slabs following a broad route.
 local waterSegments = {
-	{ Vector3.new(-220, 0.8, 70), Vector3.new(-80, 0.8, 10), 34 },
-	{ Vector3.new(-80, 0.8, 10), Vector3.new(65, 0.8, -35), 38 },
-	{ Vector3.new(65, 0.8, -35), Vector3.new(225, 0.8, -115), 42 },
+	{ a = Vector3.new(-220, 0.8, 70), b = Vector3.new(-80, 0.8, 10), width = 34 },
+	{ a = Vector3.new(-80, 0.8, 10), b = Vector3.new(65, 0.8, -35), width = 38 },
+	{ a = Vector3.new(65, 0.8, -35), b = Vector3.new(225, 0.8, -115), width = 42 },
 }
 for index, segment in ipairs(waterSegments) do
-	local a = segment[1]
-	local b = segment[2]
-	local width = segment[3]
+	local a = segment.a
+	local b = segment.b
+	local width = segment.width
 	local midpoint = (a + b) * 0.5
 	local delta = b - a
 	local water = makePart(
